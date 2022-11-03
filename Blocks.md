@@ -1,2 +1,10 @@
-- [Redstone](https://github.com/2mal3/Minecraft-Rebalanced/wiki/Redstone)
-- [Leaves](https://github.com/2mal3/Minecraft-Rebalanced/wiki/Leaves)
+
+<details>
+  <summary>Redstone</summary>
+  All Redstone components can no longer be destroyed by water. Theoretically, circuits in water would also be possible.
+</details>
+
+<details>
+  <summary>Leaves</summary>
+  All leaf types can drop apples and the general drop probability for saplings, sticks and apples has been increased.
+</details>
