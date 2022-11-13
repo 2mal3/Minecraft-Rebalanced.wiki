@@ -1,5 +1,10 @@
 
 <details>
+  <summary>Buried Treasure</summary>
+  The relative position of a buried treasure in the chunk has been changed to make it harder to find. I won't tell you the new coordinates.
+</details>
+
+<details>
   <summary>Village Tool & Weapon Smith House</summary>
   The chests can no longer have diamonds in them.
 </details>
