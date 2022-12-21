@@ -1,0 +1,2 @@
+- [Leaves](https://github.com/2mal3/Minecraft-Rebalanced/wiki/leaves)
+- [Redstone](https://github.com/2mal3/Minecraft-Rebalanced/wiki/redstone)

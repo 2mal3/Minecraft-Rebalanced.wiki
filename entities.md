@@ -1,0 +1,6 @@
+- [Animals](https://github.com/2mal3/Minecraft-Rebalanced/wiki/animals)
+- [Enderman](https://github.com/2mal3/Minecraft-Rebalanced/wiki/enderman)
+- [Evokers](https://github.com/2mal3/Minecraft-Rebalanced/wiki/evokers)
+- [Pets](https://github.com/2mal3/Minecraft-Rebalanced/wiki/pets)
+- [piglins](https://github.com/2mal3/Minecraft-Rebalanced/wiki/piglins)
+- [Polar Bears](https://github.com/2mal3/Minecraft-Rebalanced/wiki/polar-bears)
