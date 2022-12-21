@@ -4,3 +4,4 @@
 - [Pets](https://github.com/2mal3/Minecraft-Rebalanced/wiki/Pets)
 - [Piglins](https://github.com/2mal3/Minecraft-Rebalanced/wiki/Piglins)
 - [Polar Bears](https://github.com/2mal3/Minecraft-Rebalanced/wiki/Polar-Bears)
+- [Zombies](https://github.com/2mal3/Minecraft-Rebalanced/wiki/Zombies)
