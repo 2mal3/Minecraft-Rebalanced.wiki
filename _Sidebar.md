@@ -1,4 +1,4 @@
-### [Home](https://github.com/2mal3/Minecraft-Rebalanced/wiki)
+[Home](https://github.com/2mal3/Minecraft-Rebalanced/wiki)
 
 ### Category Pages
 
