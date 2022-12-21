@@ -1,0 +1,1 @@
+Piglins also protect blocks from which Bastions are built (Blackstone, Polished Blackstone, ...) and will attack you if you mine them. This adds a bit more danger to Bastions, as you can no longer build through the walls without worry.
