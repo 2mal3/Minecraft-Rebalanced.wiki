@@ -1,4 +1,0 @@
-- [Diamond Ore](https://github.com/2mal3/Minecraft-Rebalanced/wiki/diamond-ore)
-- [Dynamic Difficulty](https://github.com/2mal3/Minecraft-Rebalanced/wiki/dynamic-difficulty)
-- [Light](https://github.com/2mal3/Minecraft-Rebalanced/wiki/light)
-- [Weather](https://github.com/2mal3/Minecraft-Rebalanced/wiki/weather)

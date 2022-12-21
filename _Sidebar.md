@@ -1,7 +1,7 @@
 ### Category Pages
 
-- [Entities](https://github.com/2mal3/Minecraft-Rebalanced/wiki/entities)
-- [Items](https://github.com/2mal3/Minecraft-Rebalanced/wiki/items)
-- [Blocks](https://github.com/2mal3/Minecraft-Rebalanced/wiki/blocks)
-- [Structures](https://github.com/2mal3/Minecraft-Rebalanced/wiki/structures)
-- [World](https://github.com/2mal3/Minecraft-Rebalanced/wiki/world)
+- [Entities](https://github.com/2mal3/Minecraft-Rebalanced/wiki/Entities)
+- [Items](https://github.com/2mal3/Minecraft-Rebalanced/wiki/Items)
+- [Blocks](https://github.com/2mal3/Minecraft-Rebalanced/wiki/Blocks)
+- [Structures](https://github.com/2mal3/Minecraft-Rebalanced/wiki/Structures)
+- [World](https://github.com/2mal3/Minecraft-Rebalanced/wiki/World)

@@ -1,0 +1,3 @@
+- [Ancient City](https://github.com/2mal3/Minecraft-Rebalanced/wiki/Ancient-City)
+- [Buried Treasure](https://github.com/2mal3/Minecraft-Rebalanced/wiki/Buried-Treasure)
+- [Village-Tool & Weapon Smith House](https://github.com/2mal3/Minecraft-Rebalanced/wiki/Village-Tool-&-Weapon-Smith-House)
