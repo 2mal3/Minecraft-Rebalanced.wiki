@@ -1,1 +1,2 @@
+- [General Loot](https://github.com/2mal3/Minecraft-Rebalanced/wiki/General-Loot)
 - [Village](https://github.com/2mal3/Minecraft-Rebalanced/wiki/Village)
